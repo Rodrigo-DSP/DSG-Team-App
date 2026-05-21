@@ -1,0 +1,683 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "abbreviation": "SAT",
+      "fullName": "System Acceptance Testing",
+      "color": "#EF4444",
+      "priority_level": 3
+    },
+    {
+      "id": 2,
+      "abbreviation": "SFMS",
+      "fullName": "Smart Factory Management System",
+      "color": "#F97316",
+      "priority_level": 2
+    },
+    {
+      "id": 3,
+      "abbreviation": "IATF",
+      "fullName": "International Automotive Task Force",
+      "color": "#F59E0B",
+      "priority_level": 1
+    },
+    {
+      "id": 4,
+      "abbreviation": "CQTS",
+      "fullName": "Customer Quality Tracking System",
+      "color": "#10B981",
+      "priority_level": 3
+    },
+    {
+      "id": 5,
+      "abbreviation": "LPA",
+      "fullName": "Layered Process Audit",
+      "color": "#3B82F6",
+      "priority_level": 4
+    },
+    {
+      "id": 6,
+      "abbreviation": "PROJECT",
+      "fullName": "General Project Work",
+      "color": "#8B5CF6",
+      "priority_level": 2
+    },
+    {
+      "id": 7,
+      "abbreviation": "TOOL",
+      "fullName": "Tool Development",
+      "color": "#EC4899",
+      "priority_level": 3
+    },
+    {
+      "id": 8,
+      "abbreviation": "ALS",
+      "fullName": "Admin/Learning/Social",
+      "color": "#64748B",
+      "priority_level": 5
+    }
+  ],
+  "team_members": [
+    {
+      "id": 1,
+      "name": "Paul",
+      "role": "Engineer",
+      "avatar_color": "#6366f1",
+      "avatar_url": null,
+      "weekly_hours": 40.0,
+      "is_active": 1
+    },
+    {
+      "id": 2,
+      "name": "Rishab",
+      "role": "Tester",
+      "avatar_color": "#10b981",
+      "avatar_url": null,
+      "weekly_hours": 40.0,
+      "is_active": 1
+    },
+    {
+      "id": 3,
+      "name": "Rodrigo",
+      "role": "Team Leader",
+      "avatar_color": "#f59e0b",
+      "avatar_url": null,
+      "weekly_hours": 40.0,
+      "is_active": 1
+    },
+    {
+      "id": 4,
+      "name": "Sophie",
+      "role": "Developer",
+      "avatar_color": "#ef4444",
+      "avatar_url": null,
+      "weekly_hours": 32.0,
+      "is_active": 1
+    },
+    {
+      "id": 5,
+      "name": "New Staff",
+      "role": null,
+      "avatar_color": "#a1d120",
+      "avatar_url": null,
+      "weekly_hours": null,
+      "is_active": 0
+    }
+  ],
+  "weeks": [
+    {
+      "id": 1,
+      "week_number": 16,
+      "year": 2026,
+      "created_at": "2026-04-20 08:55:11"
+    },
+    {
+      "id": 2,
+      "week_number": 17,
+      "year": 2026,
+      "created_at": "2026-04-20 08:55:31"
+    },
+    {
+      "id": 3,
+      "week_number": 18,
+      "year": 2026,
+      "created_at": "2026-04-20 09:34:48"
+    },
+    {
+      "id": 4,
+      "week_number": 19,
+      "year": 2026,
+      "created_at": "2026-04-20 09:34:48"
+    },
+    {
+      "id": 5,
+      "week_number": 15,
+      "year": 2026,
+      "created_at": "2026-04-20 10:46:26"
+    },
+    {
+      "id": 6,
+      "week_number": 14,
+      "year": 2026,
+      "created_at": "2026-04-21 06:37:02"
+    },
+    {
+      "id": 7,
+      "week_number": 13,
+      "year": 2026,
+      "created_at": "2026-04-21 06:37:03"
+    },
+    {
+      "id": 8,
+      "week_number": 12,
+      "year": 2026,
+      "created_at": "2026-04-21 09:14:26"
+    }
+  ],
+  "tasks": [
+    {
+      "id": 1,
+      "week_id": 1,
+      "member_id": 1,
+      "priority": "1",
+      "task_name": "SAT",
+      "effort_hours": 15.0,
+      "updated_at": "2026-04-20 08:55:11",
+      "category_abbr": "SAT"
+    },
+    {
+      "id": 2,
+      "week_id": 1,
+      "member_id": 1,
+      "priority": "2",
+      "task_name": "SFMS",
+      "effort_hours": 1.0,
+      "updated_at": "2026-04-20 08:55:11",
+      "category_abbr": "SFMS"
+    },
+    {
+      "id": 3,
+      "week_id": 1,
+      "member_id": 1,
+      "priority": "3",
+      "task_name": "IATF follow up",
+      "effort_hours": 3.0,
+      "updated_at": "2026-04-20 08:55:11",
+      "category_abbr": "IATF"
+    },
+    {
+      "id": 4,
+      "week_id": 1,
+      "member_id": 1,
+      "priority": "4",
+      "task_name": "LPA Tool",
+      "effort_hours": 2.0,
+      "updated_at": "2026-04-20 08:55:11",
+      "category_abbr": "LPA"
+    },
+    {
+      "id": 5,
+      "week_id": 1,
+      "member_id": 1,
+      "priority": "ALS",
+      "task_name": "Admin/Learning/Social",
+      "effort_hours": 10.0,
+      "updated_at": "2026-04-20 08:55:11",
+      "category_abbr": "ALS"
+    },
+    {
+      "id": 6,
+      "week_id": 1,
+      "member_id": 2,
+      "priority": "1",
+      "task_name": "Sorting Tool",
+      "effort_hours": 2.0,
+      "updated_at": "2026-04-20 10:34:11",
+      "category_abbr": "TOOL"
+    },
+    {
+      "id": 7,
+      "week_id": 1,
+      "member_id": 2,
+      "priority": "2",
+      "task_name": "CQTS",
+      "effort_hours": 3.0,
+      "updated_at": "2026-04-20 10:34:11",
+      "category_abbr": "CQTS"
+    },
+    {
+      "id": 8,
+      "week_id": 1,
+      "member_id": 2,
+      "priority": "3",
+      "task_name": "Strat.Proj.2.2",
+      "effort_hours": 10.0,
+      "updated_at": "2026-04-20 10:34:11",
+      "category_abbr": "PROJECT"
+    },
+    {
+      "id": 9,
+      "week_id": 1,
+      "member_id": 2,
+      "priority": "4",
+      "task_name": "Power Automate",
+      "effort_hours": 10.0,
+      "updated_at": "2026-04-20 10:34:11",
+      "category_abbr": "TOOL"
+    },
+    {
+      "id": 10,
+      "week_id": 1,
+      "member_id": 2,
+      "priority": "ALS",
+      "task_name": "Admin/Learning/Social",
+      "effort_hours": 10.0,
+      "updated_at": "2026-04-20 08:55:11",
+      "category_abbr": "ALS"
+    },
+    {
+      "id": 11,
+      "week_id": 1,
+      "member_id": 3,
+      "priority": "1",
+      "task_name": "Strat.Proj.2.2",
+      "effort_hours": 10.0,
+      "updated_at": "2026-04-20 08:55:11",
+      "category_abbr": "PROJECT"
+    },
+    {
+      "id": 12,
+      "week_id": 1,
+      "member_id": 3,
+      "priority": "2",
+      "task_name": "Sorting Tool",
+      "effort_hours": 3.0,
+      "updated_at": "2026-04-20 08:55:11",
+      "category_abbr": "TOOL"
+    },
+    {
+      "id": 13,
+      "week_id": 1,
+      "member_id": 3,
+      "priority": "3",
+      "task_name": "DS & G",
+      "effort_hours": 2.0,
+      "updated_at": "2026-04-20 08:55:11",
+      "category_abbr": "PROJECT"
+    },
+    {
+      "id": 14,
+      "week_id": 1,
+      "member_id": 3,
+      "priority": "4",
+      "task_name": "SFMS + SLT",
+      "effort_hours": 2.0,
+      "updated_at": "2026-04-20 08:55:11",
+      "category_abbr": "SFMS"
+    },
+    {
+      "id": 15,
+      "week_id": 1,
+      "member_id": 3,
+      "priority": "ALS",
+      "task_name": "Admin/Learning/Social",
+      "effort_hours": 10.0,
+      "updated_at": "2026-04-20 08:55:11",
+      "category_abbr": "ALS"
+    },
+    {
+      "id": 16,
+      "week_id": 1,
+      "member_id": 4,
+      "priority": "1",
+      "task_name": "Strat.Proj.2.2",
+      "effort_hours": 15.0,
+      "updated_at": "2026-04-20 08:55:11",
+      "category_abbr": "PROJECT"
+    },
+    {
+      "id": 17,
+      "week_id": 1,
+      "member_id": 4,
+      "priority": "2",
+      "task_name": "Safe Launch Tool",
+      "effort_hours": 1.0,
+      "updated_at": "2026-04-20 08:55:11",
+      "category_abbr": "TOOL"
+    },
+    {
+      "id": 18,
+      "week_id": 1,
+      "member_id": 4,
+      "priority": "3",
+      "task_name": "DQS communication",
+      "effort_hours": 3.0,
+      "updated_at": "2026-04-20 08:55:11",
+      "category_abbr": "PROJECT"
+    },
+    {
+      "id": 19,
+      "week_id": 1,
+      "member_id": 4,
+      "priority": "4",
+      "task_name": "CFK-X and CQD",
+      "effort_hours": 3.0,
+      "updated_at": "2026-04-20 08:55:11",
+      "category_abbr": "PROJECT"
+    },
+    {
+      "id": 20,
+      "week_id": 1,
+      "member_id": 4,
+      "priority": "ALS",
+      "task_name": "Admin/Learning/Social",
+      "effort_hours": 0.0,
+      "updated_at": "2026-04-20 10:34:32",
+      "category_abbr": "ALS"
+    },
+    {
+      "id": 21,
+      "week_id": 2,
+      "member_id": 1,
+      "priority": "1",
+      "task_name": "SAT",
+      "effort_hours": 10.0,
+      "updated_at": "2026-04-21 09:02:57",
+      "category_abbr": "SAT"
+    },
+    {
+      "id": 22,
+      "week_id": 2,
+      "member_id": 1,
+      "priority": "2",
+      "task_name": "SFMS",
+      "effort_hours": 10.0,
+      "updated_at": "2026-04-21 09:03:00",
+      "category_abbr": "SFMS"
+    },
+    {
+      "id": 23,
+      "week_id": 2,
+      "member_id": 1,
+      "priority": "3",
+      "task_name": "IATF follow up",
+      "effort_hours": 3.0,
+      "updated_at": "2026-04-21 09:03:03",
+      "category_abbr": "IATF"
+    },
+    {
+      "id": 24,
+      "week_id": 2,
+      "member_id": 1,
+      "priority": "4",
+      "task_name": "LPA Tool",
+      "effort_hours": 1.0,
+      "updated_at": "2026-04-21 09:03:05",
+      "category_abbr": "LPA"
+    },
+    {
+      "id": 25,
+      "week_id": 2,
+      "member_id": 1,
+      "priority": "ALS",
+      "task_name": "Admin/Learning/Social",
+      "effort_hours": 10.0,
+      "updated_at": "2026-04-21 09:03:09",
+      "category_abbr": "ALS"
+    },
+    {
+      "id": 26,
+      "week_id": 2,
+      "member_id": 2,
+      "priority": "1",
+      "task_name": "Sorting Tool",
+      "effort_hours": 10.0,
+      "updated_at": "2026-04-21 09:03:12",
+      "category_abbr": "TOOL"
+    },
+    {
+      "id": 27,
+      "week_id": 2,
+      "member_id": 2,
+      "priority": "2",
+      "task_name": "CQTS",
+      "effort_hours": 5.0,
+      "updated_at": "2026-04-21 09:03:14",
+      "category_abbr": "CQTS"
+    },
+    {
+      "id": 28,
+      "week_id": 2,
+      "member_id": 2,
+      "priority": "3",
+      "task_name": "Strat.Proj.2.2",
+      "effort_hours": 5.0,
+      "updated_at": "2026-04-21 09:03:16",
+      "category_abbr": "PROJECT"
+    },
+    {
+      "id": 29,
+      "week_id": 2,
+      "member_id": 2,
+      "priority": "4",
+      "task_name": "Power Automate",
+      "effort_hours": 5.0,
+      "updated_at": "2026-04-21 09:03:17",
+      "category_abbr": "TOOL"
+    },
+    {
+      "id": 30,
+      "week_id": 2,
+      "member_id": 2,
+      "priority": "ALS",
+      "task_name": "Admin/Learning/Social",
+      "effort_hours": 15.0,
+      "updated_at": "2026-04-21 09:03:20",
+      "category_abbr": "ALS"
+    },
+    {
+      "id": 31,
+      "week_id": 2,
+      "member_id": 3,
+      "priority": "1",
+      "task_name": "Strat.Proj.2.2",
+      "effort_hours": 30.0,
+      "updated_at": "2026-04-21 09:03:23",
+      "category_abbr": "PROJECT"
+    },
+    {
+      "id": 32,
+      "week_id": 2,
+      "member_id": 3,
+      "priority": "2",
+      "task_name": "Sorting Tool",
+      "effort_hours": 10.0,
+      "updated_at": "2026-04-21 09:03:24",
+      "category_abbr": "TOOL"
+    },
+    {
+      "id": 33,
+      "week_id": 2,
+      "member_id": 3,
+      "priority": "3",
+      "task_name": "DS & G",
+      "effort_hours": 0.0,
+      "updated_at": "2026-04-21 09:02:41",
+      "category_abbr": "PROJECT"
+    },
+    {
+      "id": 34,
+      "week_id": 2,
+      "member_id": 3,
+      "priority": "4",
+      "task_name": "SFMS + SLT",
+      "effort_hours": 0.0,
+      "updated_at": "2026-04-21 09:02:41",
+      "category_abbr": "SFMS"
+    },
+    {
+      "id": 35,
+      "week_id": 2,
+      "member_id": 3,
+      "priority": "ALS",
+      "task_name": "Admin/Learning/Social",
+      "effort_hours": 0.0,
+      "updated_at": "2026-04-21 10:02:39",
+      "category_abbr": "ALS"
+    },
+    {
+      "id": 36,
+      "week_id": 2,
+      "member_id": 4,
+      "priority": "1",
+      "task_name": "Strat.Proj.2.2",
+      "effort_hours": 10.0,
+      "updated_at": "2026-04-21 09:03:33",
+      "category_abbr": "PROJECT"
+    },
+    {
+      "id": 37,
+      "week_id": 2,
+      "member_id": 4,
+      "priority": "2",
+      "task_name": "Safe Launch Tool",
+      "effort_hours": 10.0,
+      "updated_at": "2026-04-21 09:03:34",
+      "category_abbr": "TOOL"
+    },
+    {
+      "id": 38,
+      "week_id": 2,
+      "member_id": 4,
+      "priority": "3",
+      "task_name": "DQS communication",
+      "effort_hours": 10.0,
+      "updated_at": "2026-04-21 09:03:35",
+      "category_abbr": "PROJECT"
+    },
+    {
+      "id": 39,
+      "week_id": 2,
+      "member_id": 4,
+      "priority": "4",
+      "task_name": "CFK-X and CQD",
+      "effort_hours": 10.0,
+      "updated_at": "2026-04-21 09:04:22",
+      "category_abbr": "CQTS"
+    },
+    {
+      "id": 40,
+      "week_id": 2,
+      "member_id": 4,
+      "priority": "ALS",
+      "task_name": "Admin/Learning/Social",
+      "effort_hours": 10.0,
+      "updated_at": "2026-04-21 09:03:41",
+      "category_abbr": "ALS"
+    },
+    {
+      "id": 97,
+      "week_id": 3,
+      "member_id": 1,
+      "priority": "1",
+      "task_name": "SAT",
+      "effort_hours": 10.0,
+      "updated_at": "2026-05-07 10:10:44",
+      "category_abbr": "SAT"
+    },
+    {
+      "id": 98,
+      "week_id": 3,
+      "member_id": 1,
+      "priority": "2",
+      "task_name": "SFMS",
+      "effort_hours": 10.0,
+      "updated_at": "2026-05-07 10:10:47",
+      "category_abbr": "SFMS"
+    },
+    {
+      "id": 99,
+      "week_id": 3,
+      "member_id": 1,
+      "priority": "3",
+      "task_name": "IATF Follow Up",
+      "effort_hours": 3.0,
+      "updated_at": "2026-05-07 10:09:56",
+      "category_abbr": null
+    },
+    {
+      "id": 100,
+      "week_id": 3,
+      "member_id": 1,
+      "priority": "4",
+      "task_name": "LPA Tool",
+      "effort_hours": 1.0,
+      "updated_at": "2026-05-07 10:09:58",
+      "category_abbr": null
+    },
+    {
+      "id": 101,
+      "week_id": 4,
+      "member_id": 1,
+      "priority": "1",
+      "task_name": "SAT",
+      "effort_hours": 0.0,
+      "updated_at": "2026-05-07 10:10:03",
+      "category_abbr": null
+    },
+    {
+      "id": 102,
+      "week_id": 4,
+      "member_id": 1,
+      "priority": "2",
+      "task_name": "SFMS",
+      "effort_hours": 0.0,
+      "updated_at": "2026-05-07 10:10:03",
+      "category_abbr": null
+    },
+    {
+      "id": 103,
+      "week_id": 4,
+      "member_id": 1,
+      "priority": "3",
+      "task_name": "IATF Follow Up",
+      "effort_hours": 0.0,
+      "updated_at": "2026-05-07 10:10:03",
+      "category_abbr": null
+    },
+    {
+      "id": 104,
+      "week_id": 4,
+      "member_id": 1,
+      "priority": "4",
+      "task_name": "LPA Tool",
+      "effort_hours": 0.0,
+      "updated_at": "2026-05-07 10:10:03",
+      "category_abbr": null
+    }
+  ],
+  "member_availability": [
+    {
+      "id": 1,
+      "week_id": 2,
+      "member_id": 1,
+      "available_hours": 32.0,
+      "reason": "Public Holiday"
+    },
+    {
+      "id": 4,
+      "week_id": 2,
+      "member_id": 2,
+      "available_hours": 32.0,
+      "reason": "Public Holiday"
+    },
+    {
+      "id": 5,
+      "week_id": 2,
+      "member_id": 3,
+      "available_hours": 32.0,
+      "reason": "Public Holiday"
+    },
+    {
+      "id": 6,
+      "week_id": 2,
+      "member_id": 4,
+      "available_hours": 24.0,
+      "reason": "Public Holiday"
+    },
+    {
+      "id": 45,
+      "week_id": 3,
+      "member_id": 1,
+      "available_hours": 40.0,
+      "reason": "Public Holiday"
+    },
+    {
+      "id": 46,
+      "week_id": 1,
+      "member_id": 1,
+      "available_hours": 40.0,
+      "reason": "Regular Week"
+    }
+  ]
+}

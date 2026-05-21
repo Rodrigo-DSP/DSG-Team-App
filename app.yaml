@@ -1,0 +1,15 @@
+command: ["npx", "tsx", "server.ts"]
+env:
+  - name: NODE_ENV
+    value: "production"
+  - name: DATABRICKS_SERVER_HOSTNAME
+    value: "dbc-0bb60ed4-3b18.cloud.databricks.com"
+  - name: DATABRICKS_HTTP_PATH
+    value: "/sql/1.0/warehouses/3d6da1de4808ff42"
+  - name: DATABRICKS_CATALOG
+    value: "playground"
+  - name: DATABRICKS_SCHEMA
+    value: "pg_uidr1823"
+  # OPTIONAL: Uncomment and paste your Personal Access Token below to bypass OAuth Service Principal permissions
+  # - name: DATABRICKS_TOKEN
+  #   value: "your-personal-access-token"
